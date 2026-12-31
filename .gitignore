@@ -1,0 +1,11 @@
+node_modules/
+dist/
+uploads/
+data/journal.json
+data/auth.json
+data/ACCESS-CODE.txt
+data/RENDER-SETUP.txt
+tools/
+*.log
+.DS_Store
+Student Medical Form.pdf

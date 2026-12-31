@@ -1,0 +1,17 @@
+# Render Blueprint for the 2027 Trading Journal (ST. DERRICK'S FX).
+# Deploy in Render: New > Blueprint, pick this repo, then enter an access code
+# for JOURNAL_ACCESS_CODE when Render asks for it.
+services:
+  - type: web
+    name: 2027-trading-journal
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      # Sign-in code for the journal. Set it in the Render Dashboard.
+      # Use 6–64 letters, numbers or dashes.
+      - key: JOURNAL_ACCESS_CODE
+        sync: false
